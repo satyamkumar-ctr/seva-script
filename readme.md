@@ -1,15 +1,15 @@
-# 🏥 Hospital Seva — by Team Seva-Script 
+#  Hospital Seva — by Team Seva-Script 
 
 > **Healthcare should not begin with a queue.**
 > Seva Script brings the first steps of a hospital visit online, before you travel.
 
 **Book doctors. Check beds online. Get help faster.**
 
-🔗 **Live Demo:** https://granth784.github.io/seva-script/
+ **Live Demo:** https://granth784.github.io/seva-script/
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 1. [Problem Statement](#-problem-statement)
 2. [Solution](#-solution)
