@@ -25,7 +25,7 @@
 
 ---
 
-## 🚨 Problem Statement
+##  Problem Statement
 
 | # | Problem | Our Answer |
 |---|---------|-----------|
@@ -35,22 +35,22 @@
 
 ---
 
-## 💡 Solution
+##  Solution
 
 Hospital Seva is a single, student-friendly web hub with **six essential services** in one place:
 
 | Service | Purpose |
 |---------|---------|
-| 🩺 **Doctors** | Find and book specialists |
-| 🛏️ **Beds** | See ward capacity before arrival |
-| 📅 **My Bookings** | Keep all appointments together |
-| 🚑 **Emergency** | Request urgent help, 24x7 |
-| 🩸 **Blood** | Check stock, request a unit, register as donor |
-| ✉️ **Contact** | Send a query to the hospital through a form |
+|  **Doctors** | Find and book specialists |
+|  **Beds** | See ward capacity before arrival |
+|  **My Bookings** | Keep all appointments together |
+|  **Emergency** | Request urgent help, 24x7 |
+|  **Blood** | Check stock, request a unit, register as donor |
+|  **Contact** | Send a query to the hospital through a form |
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---------|-------------|
@@ -68,7 +68,7 @@ Hospital Seva is a single, student-friendly web hub with **six essential service
 
 ---
 
-## ⚙️ How Each Module Works
+##  How Each Module Works
 
 ### 1. Doctor Booking (4 steps)
 
@@ -137,7 +137,7 @@ flowchart LR
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Used For |
 |-------|-----------|----------|
@@ -170,7 +170,7 @@ flowchart LR
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 Use this layout when pushing to GitHub:
 
@@ -245,7 +245,7 @@ hospital-seva/
 
 ---
 
-## 🗂️ Data Model
+##  Data Model
 
 | Entity | Fields |
 |--------|--------|
@@ -259,7 +259,7 @@ hospital-seva/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 **Prerequisites:** a modern browser. No build step or installation is needed.
 
@@ -276,7 +276,7 @@ cd hospital-seva
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 Hosted free on **GitHub Pages**:
 
@@ -287,7 +287,7 @@ Hosted free on **GitHub Pages**:
 
 ---
 
-## 🔮 Future Scope
+##  Future Scope
 
 | Feature | Description |
 |---------|-------------|
@@ -300,14 +300,14 @@ Hosted free on **GitHub Pages**:
 
 ---
 
-## ⚠️ Current Limitations
+##  Current Limitations
 
 - Data is stored in the browser (`localStorage`), so bookings are not shared across devices.
 - Bed and blood counts are static until the backend is added.
 
 ---
 
-## 👥 Team
+##  Team
 
 **Team Git Well Soon — Seva Script**
 
